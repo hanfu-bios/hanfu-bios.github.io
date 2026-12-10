@@ -57,11 +57,28 @@ pre, tt {
 
 a, a > tt {
 	color: #224b8d;
-	text-decoration: none;
+	text-decoration: underline;
+	text-underline-offset: 0.15em;
+	text-decoration-thickness: from-font;
 }
 
-a:hover {
-	border-bottom: 1px gray dotted;
+a:hover, a:hover > tt {
+	color: #16325f;
+	text-decoration-thickness: 2px;
+}
+
+a:focus {
+	outline: 2px solid #224b8d;
+	outline-offset: 2px;
+}
+
+a:focus:not(:focus-visible) {
+	outline: none;
+}
+
+a:focus-visible {
+	outline: 2px solid #224b8d;
+	outline-offset: 2px;
 }
 
 #layout-menu a.current:link, #layout-menu a.current:visited {
